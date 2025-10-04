@@ -1,0 +1,26 @@
+#cart0{
+    display: flex;
+    margin: auto;
+    width: 600px;
+    background-color: rgb(199, 225, 255);
+
+}
+#cart2{
+    padding-left: 10px;
+}
+#remove{
+    padding: 5px 25px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 5px;
+}
+img{
+    height: 200px;
+    width: 200px;
+    /* background-color: rgb(171, 228, 247); */
+}
+#pay{
+    padding: 5px 10px;
+    background-color: green;
+    color: white;
+}

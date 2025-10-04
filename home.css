@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: cadetblue;
+}
+nav{
+    width: 100vw;
+    height: 50px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 20px;
+    position: sticky;
+    top: 0px;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#logo{
+    color: red;
+    font-size: 40px;
+}
+a{
+    text-decoration: none;
+        color: white;
+}
+a:hover{
+    color: orangered;
+}
+#search{
+    display: flex;
+    height: 25px;
+    width: 200px;
+    padding-bottom: 5px;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: #000;
+   border-radius: 8px;
+}
+input{
+    height: 22px;
+    border: none;
+    outline: none;
+}
+i{  color: #000;
+    font-size: 15px;
+    padding-right: 5px;
+}
+#cart_logo{
+    color:white;
+}
+.viewMore{
+    margin-left: 150px;
+    background-color: blue;
+    padding: 3px 5px;
+    border-radius: 8px;
+    color: white;
+}
+
+
+
+img{
+    height: 200px;
+    width: 200px;
+}
+#box{
+display: flex;
+flex-wrap: wrap;
+}
+#card{
+    height: 360px;
+    width: 245px;
+    background-color:white;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5px;
+}
+#card:hover{
+    transition-duration: 0.7s;
+    background-color: rgb(181, 139, 87);
+}
+
+
+#title{
+    color: rgb(46, 46, 46);
+}
+h4{
+    background-color: rgba(253, 3, 3, 0.791);
+    width: 110px;
+    border-radius: 6px;
+    padding: 0px 3px;
+}
+span{
+    font-size: 13px;
+    background-color: lightpink;
+    padding: 0px 5px;
+}
+
+
+
+
+#viewMore_detils{
+    display: flex;
+}
+#viewMore_img{
+    height: 400px;
+    width: 400px;
+}
+#viewMore_img:hover{
+    transition-duration: 1s;
+        transform: translate(50px,-50px);
+        transform: rotate(45deg );
+}
+#viewMore_secend{
+    padding: 50px 20px 0px 0px;
+}
+#btn1_section{
+    padding: 3px 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+}
+#btn2_section{
+     padding: 3px 10px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+}
+#reviews{
+    width: 100vw;
+    padding: 20px;
+}
+
